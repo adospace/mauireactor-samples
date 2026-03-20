@@ -12,10 +12,7 @@ public static class MauiProgram
         var builder = MauiApp.CreateBuilder();
         builder
             .UseMauiReactorApp<MainPage>()
-            .UseMauiCommunityToolkitMediaElement()
-#if DEBUG
-            //.EnableMauiReactorHotReload()
-#endif
+            .UseMauiCommunityToolkitMediaElement(false)
             .ConfigureFonts(fonts =>
             {
                 fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
