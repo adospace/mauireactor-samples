@@ -66,7 +66,7 @@ public partial class MediaElement<T>
         if (newAsIMediaElement.SourceUri != null &&
             _controlCache.TryGetValue(newAsIMediaElement.SourceUri, out var player))
         {
-            _nativeControl = player;
+            _nativeControl = (T?)player;
         }
         else
         {
@@ -92,7 +92,7 @@ public partial class MediaElement<T>
     {
         Validate.EnsureNotNull(NativeControl);
         var thisAsIMediaElement = (IMediaElement)this;
-        SetPropertyValue(NativeControl, CommunityToolkit.Maui.Views.MediaElement.ShowsPlaybackControlsProperty, thisAsIMediaElement.ShowsPlaybackControls);
+        SetPropertyValue(NativeControl, CommunityToolkit.Maui.Views.MediaElement.ShouldShowPlaybackControlsProperty, thisAsIMediaElement.ShowsPlaybackControls);
 
         if (thisAsIMediaElement.SourceUri != null)
         {
