@@ -20,13 +20,6 @@ public static class MauiProgram
             })
             .UseMauiCommunityToolkit()
             .UseBottomSheet()
-#if DEBUG
-            .EnableMauiReactorHotReload()
-            .OnMauiReactorUnhandledException(ex =>
-            {
-                System.Diagnostics.Debug.WriteLine(ex.ExceptionObject);
-            })
-#endif
             .ConfigureFonts(fonts =>
             {
                 fonts.AddFont("PlusJakartaSans-Regular.ttf", "PlusJakartaSansRegular");
