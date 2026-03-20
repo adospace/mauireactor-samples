@@ -17,9 +17,6 @@ public static class MauiProgram
         builder
             .UseMauiReactorApp<MainPage>()
             .UseMauiCommunityToolkit()
-#if DEBUG
-            .EnableMauiReactorHotReload()
-#endif
             .ConfigureFonts(fonts =>
             {
                 fonts.AddFont("Inter-Regular.ttf", "InterRegular");
