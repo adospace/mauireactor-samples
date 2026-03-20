@@ -55,13 +55,13 @@ class MainPage : Component<MainPageState>
             Grid("100,400", "*,*",
                 Button("Game Board")
                     .TextColor(currentView == PageView.GameBoard ? Colors.White : Colors.Black)
-                    .BackgroundColor(currentView == PageView.GameBoard ? Theme.GreenColor : Colors.LightGray)
+                    .BackgroundColor(currentView == PageView.GameBoard ? DigitsGame.Resources.Styles.Theme.GreenColor : Colors.LightGray)
                     .OnClicked(()=>_mainStateParameter?.Set(_ => _.PageView = PageView.GameBoard))
                     .Margin(10),
 
                 Button("Operations")
                     .TextColor(currentView == PageView.OperationList ? Colors.White : Colors.Black)
-                    .BackgroundColor(currentView == PageView.OperationList ? Theme.GreenColor : Colors.LightGray)
+                    .BackgroundColor(currentView == PageView.OperationList ? DigitsGame.Resources.Styles.Theme.GreenColor : Colors.LightGray)
                     .OnClicked(()=>_mainStateParameter?.Set(_ => _.PageView = PageView.OperationList))
                     .GridColumn(1)
                     .Margin(10),

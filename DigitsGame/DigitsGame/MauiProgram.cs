@@ -11,9 +11,6 @@ namespace DigitsGame
             var builder = MauiApp.CreateBuilder();
             builder
                 .UseMauiReactorApp<MainPage>()
-#if DEBUG
-            .EnableMauiReactorHotReload()
-#endif
                 .ConfigureFonts(fonts =>
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");

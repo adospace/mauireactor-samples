@@ -66,9 +66,9 @@ partial class GameBoardNumberButton : Component<GameBoardNumberButtonState>
                     {
                         new Ellipse()
                             .StrokeSize(_isSelected ? 0 : 3)
-                            .StrokeColor(_isSelected ? Theme.GreenColor : Colors.Black)
+                            .StrokeColor(_isSelected ? DigitsGame.Resources.Styles.Theme.GreenColor : Colors.Black)
                             .StrokeDashPattern(_isSelected ? null : new[] { 3.0f, 2.0f })
-                            .FillColor(_isSelected ? Theme.GreenColor : Colors.White)
+                            .FillColor(_isSelected ? DigitsGame.Resources.Styles.Theme.GreenColor : Colors.White)
                             ,
 
                         new Text($"{State.PreviousValue ?? State.Number?.Value}")
