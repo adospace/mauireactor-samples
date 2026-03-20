@@ -73,7 +73,7 @@ partial class NewTaskPane : Component<NewTaskPaneState>
 
         return Border(
             DatePicker()
-                .OnDateSelected(date => SetState(s => s.TimeStamp = date))
+                .OnDateSelected(date => SetState(s => s.TimeStamp = date ?? DateTime.Now))
                 .TextColor(ApplicationTheme.DarkGray)
             )
             .Padding(12, 0)
