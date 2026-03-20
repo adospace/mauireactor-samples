@@ -11,9 +11,6 @@ public static class MauiProgram
         var builder = MauiApp.CreateBuilder();
         builder
             .UseMauiReactorApp<MainPage>()
-#if DEBUG
-            .EnableMauiReactorHotReload()
-#endif
             .ConfigureFonts(fonts =>
             {
                 fonts.AddFont("Rubik-Bold.ttf", "RubikBold");
