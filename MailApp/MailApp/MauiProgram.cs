@@ -16,14 +16,6 @@ namespace MailApp
             builder
                 .UseMauiReactorApp<MainPage>()
                 .UseShiny()
-                
-#if DEBUG
-                .EnableMauiReactorHotReload()
-                .OnMauiReactorUnhandledException(args =>
-                {
-                    System.Diagnostics.Debug.WriteLine(args.ExceptionObject);
-                })
-#endif
                 .ConfigureFonts(fonts =>
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
