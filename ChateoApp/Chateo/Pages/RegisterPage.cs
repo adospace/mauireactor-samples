@@ -2,6 +2,7 @@
 using Chateo.Services;
 using Chateo.Shared;
 using MauiReactor;
+using Theme = Chateo.Resources.Styles.Theme;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Maui.Storage;
 using System;

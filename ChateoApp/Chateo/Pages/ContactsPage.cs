@@ -4,6 +4,7 @@ using Chateo.Services;
 using Chateo.Shared;
 using Humanizer;
 using MauiReactor;
+using Theme = Chateo.Resources.Styles.Theme;
 using MauiReactor.Shapes;
 using Microsoft.Extensions.DependencyInjection;
 using System;

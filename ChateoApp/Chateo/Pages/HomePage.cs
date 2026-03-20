@@ -1,6 +1,7 @@
 ﻿using Chateo.Pages.Components;
 using Chateo.Resources.Styles;
 using MauiReactor;
+using Theme = Chateo.Resources.Styles.Theme;
 using System;
 
 namespace Chateo.Pages;
