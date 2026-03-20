@@ -10,16 +10,7 @@ namespace SurfingApp
         {
             var builder = MauiApp.CreateBuilder();
             builder
-                .UseMauiReactorApp<MainPage>(app =>
-                {
-                    app.AddResource("Resources/Styles/Colors.xaml");
-                    app.AddResource("Resources/Styles/Styles.xaml");
-
-                    app.SetWindowsSpecificAssetsDirectory("Assets");
-                })
-#if DEBUG
-            .EnableMauiReactorHotReload()
-#endif
+                .UseMauiReactorApp<MainPage>()
                 .ConfigureFonts(fonts =>
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
